@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Artur Pilch — Online Coaching</title><meta name="description" content="Online coaching with Artur Pilch, Master PT. Training, nutrition and weekly check-ins. Rugby, UK and online worldwide."><style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f7f5f0;color:#18181b}header{position:sticky;top:0;background:rgba(247,245,240,.92);backdrop-filter:blur(10px);border-bottom:1px solid #e5e0d8;z-index:5}.wrap{max-width:1120px;margin:auto;padding:0 20px}.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}.logo{font-weight:800;font-size:28px;letter-spacing:-.04em}.logo span{color:#e30613}.logo small{display:block;font-size:11px;letter-spacing:.28em;font-weight:700}.btn{display:inline-block;background:#18181b;color:white;text-decoration:none;padding:14px 22px;border-radius:999px;font-weight:700;border:0;cursor:pointer}.btn.red{background:#e30613}.hero{padding:64px 0 40px}.pill{display:inline-block;background:#18181b;color:white;border-radius:999px;padding:8px 14px;font-size:12px;letter-spacing:.18em;font-weight:800}h1{font-size:clamp(44px,8vw,88px);line-height:.95;letter-spacing:-.05em;margin:22px 0}h2{font-size:clamp(32px,5vw,52px);letter-spacing:-.04em;margin:0 0 16px}p{font-size:18px;line-height:1.6;color:#444}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}.card{background:white;border:1px solid #e5e0d8;border-radius:24px;padding:24px;box-shadow:0 12px 30px rgba(0,0,0,.05)}section{padding:44px 0}.results img{width:100%;border-radius:20px;display:block}.results figure{margin:0}.results figcaption{font-weight:800;padding:14px 4px 0}.form{display:grid;gap:14px}label{font-weight:700}input,select,textarea{width:100%;padding:14px;border:1px solid #d8d2c7;border-radius:14px;font:inherit;background:white}footer{padding:36px 0;color:#666}.disc{width:120px;height:120px;background:#e30613;border-radius:50%;float:right;opacity:.95}@media(max-width:640px){.disc{display:none}.nav .btn{padding:10px 14px}}
+</style></head><body>
+<header><div class="wrap nav"><div class="logo">artur pilch<span>.</span><small>MASTER PT</small></div><a class="btn red" href="#apply">Apply for coaching</a></div></header>
+<main class="wrap">
+<section class="hero"><div class="disc"></div><span class="pill">ONLINE COACHING</span><h1>Train with a plan.<br>Eat with a target.<br>Check in every week.</h1><p>I’m Artur Pilch, Master Personal Trainer based in Rugby, UK, coaching online worldwide. I’ve been coaching for 16 years and have worked with over 600 clients. You get a training plan built around your life, clear calories and macros, weekly check-ins and adjustments when progress slows down.</p><p><strong>Training • Nutrition • Weekly check-ins</strong></p><p><a class="btn" href="#apply">Apply for coaching</a> <a class="btn red" href="https://www.instagram.com/arturpilchpt/" target="_blank" rel="noopener">DM “COACH”</a></p></section>
+<section><h2>Real client results</h2><p>No fake promises. Just consistent training, food targets and weekly accountability.</p><div class="grid results">
+<figure class="card"><img src="kamil.webp" alt="Kamil client transformation"><figcaption>Kamil — 24 kg down</figcaption></figure>
+<figure class="card"><img src="agnieszka.webp" alt="Agnieszka client transformation"><figcaption>Agnieszka — 12 kg down</figcaption></figure>
+<figure class="card"><img src="ricardo.webp" alt="Ricardo client transformation"><figcaption>Ricardo — 107 kg to 80 kg</figcaption></figure>
+<figure class="card"><img src="veronica.webp" alt="Veronica client transformation"><figcaption>Veronica — real progress</figcaption></figure>
+<figure class="card"><img src="anna.webp" alt="Anna client transformation"><figcaption>Anna — 9 months of work</figcaption></figure>
+<figure class="card"><img src="ola.webp" alt="Ola client transformation"><figcaption>Ola — stronger and leaner</figcaption></figure>
+</div></section>
+<section><h2>What you get</h2><div class="grid">
+<div class="card"><h3>Training plan</h3><p>A plan for your gym or home setup, with exercises, sets, reps and progression.</p></div>
+<div class="card"><h3>Nutrition targets</h3><p>Calories and macros set for your goal, adjusted from your weekly data.</p></div>
+<div class="card"><h3>Weekly check-ins</h3><p>Weight, measurements, photos, training performance and honest feedback every week.</p></div>
+<div class="card"><h3>Technique support</h3><p>Send videos of your lifts and get clear corrections, not guesswork.</p></div>
+</div></section>
+<section id="apply"><h2>Apply for coaching</h2><p>Tell me your goal and how you prefer to talk. I’ll reply personally.</p>
+<form class="card form" id="coachForm">
+<label>Your name<input name="name" required autocomplete="name"></label>
+<label>Email<input name="email" type="email" required autocomplete="email"></label>
+<label>Your goal<select name="goal"><option>Lose fat</option><option>Build muscle</option><option>Get stronger</option><option>Recomposition</option><option>General fitness</option></select></label>
+<label>Preferred contact<select name="channel"><option>Instagram</option><option>Messenger</option><option>WhatsApp</option><option>Email</option></select></label>
+<label>Message<textarea name="message" rows="5" placeholder="Where are you now, and where do you want to be?"></textarea></label>
+<button class="btn red" type="submit">Send application</button>
+<p style="font-size:14px">This opens your email app with the application ready to send.</p>
+</form></section>
+</main><footer><div class="wrap">artur pilch. MASTER PT — Rugby, UK • Online worldwide • Instagram @arturpilchpt</div></footer>
+<script>
+document.getElementById('coachForm').addEventListener('submit',function(e){e.preventDefault();const f=new FormData(e.target);const body=['Name: '+f.get('name'),'Email: '+f.get('email'),'Goal: '+f.get('goal'),'Preferred contact: '+f.get('channel'),'','Message:',f.get('message')].join('\n');location.href='mailto:piluniu@gmail.com?subject='+encodeURIComponent('COACH application — '+f.get('name'))+'&body='+encodeURIComponent(body);});
+</script></body></html>
