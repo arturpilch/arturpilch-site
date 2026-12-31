@@ -1,0 +1,113 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Formularz startowy — dieta | Artur Pilch Master PT</title><meta name="description" content="Formularz startowy do ułożenia diety — Artur Pilch, Master PT. Kilka kliknięć i mam wszystko, czego potrzebuję."><style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f7f5f0;color:#18181b}header{position:sticky;top:0;background:rgba(247,245,240,.92);backdrop-filter:blur(10px);border-bottom:1px solid #e5e0d8;z-index:5}.wrap{max-width:760px;margin:auto;padding:0 20px}.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}.logo{font-weight:800;font-size:28px;letter-spacing:-.04em}.logo span{color:#e30613}.logo small{display:block;font-size:11px;letter-spacing:.28em;font-weight:700}.btn{display:inline-block;background:#e30613;color:white;text-decoration:none;padding:16px 26px;border-radius:999px;font-weight:700;border:0;cursor:pointer;font-size:17px;width:100%}h1{font-size:clamp(32px,6vw,48px);line-height:1.02;letter-spacing:-.03em;margin:18px 0 8px}h2{font-size:21px;margin:0 0 14px}p{font-size:17px;line-height:1.55;color:#444}section{padding:26px 0 6px}.card{background:white;border:1px solid #e5e0d8;border-radius:24px;padding:24px;box-shadow:0 12px 30px rgba(0,0,0,.05);margin-bottom:18px}label.lbl{font-weight:700;display:block;margin:14px 0 8px}input[type=text],input[type=number],input[type=email],textarea{width:100%;padding:13px;border:1px solid #d8d2c7;border-radius:14px;font:inherit;background:white}.opts{display:flex;flex-wrap:wrap;gap:8px}.opt input{position:absolute;opacity:0;pointer-events:none}.opt span{display:inline-block;padding:10px 16px;border:1.5px solid #d8d2c7;border-radius:999px;font-weight:600;cursor:pointer;background:white}.opt input:checked+span{background:#18181b;color:white;border-color:#18181b}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:560px){.grid2{grid-template-columns:1fr}}.hidden{display:none}.ok{background:#e9f7ee;border:1px solid #bfe6cc;border-radius:16px;padding:18px;font-weight:600}.err{background:#fdecec;border:1px solid #f5c2c2;border-radius:16px;padding:18px;font-weight:600}footer{padding:30px 0;color:#666;font-size:14px}
+</style></head><body>
+<header><div class="wrap nav"><div class="logo">artur pilch<span>.</span><small>MASTER PT</small></div></div></header>
+<main class="wrap">
+<h1>Formularz startowy — dieta</h1>
+<p>Klikaj, nie wpisuj. Kilka minut i mam wszystko, czego potrzebuję, żeby policzyć Ci kalorie i makro oraz ułożyć jadłospis pod Twój cel i Twoje treningi.</p>
+<form id="dietForm">
+<section><div class="card"><h2>1. Podstawy</h2>
+<label class="lbl">Imię</label><input type="text" name="imie" required autocomplete="name">
+<label class="lbl">E-mail</label><input type="email" name="email" required autocomplete="email">
+<div class="grid2"><div><label class="lbl">Wzrost (cm)</label><input type="number" name="wzrost" min="120" max="230" required></div>
+<div><label class="lbl">Aktualna waga (kg)</label><input type="number" name="waga" min="35" max="250" step="0.1" required></div></div>
+<label class="lbl">Wiek</label><input type="number" name="wiek" min="14" max="90" required>
+<label class="lbl">Twój cel</label><div class="opts">
+<label class="opt"><input type="radio" name="cel" value="Schudnąć" required><span>Schudnąć</span></label>
+<label class="opt"><input type="radio" name="cel" value="Przytyć"><span>Przytyć</span></label>
+<label class="opt"><input type="radio" name="cel" value="Utrzymać wagę i poprawić formę"><span>Utrzymać i poprawić formę</span></label></div>
+</div></section>
+<section><div class="card"><h2>2. Aktywność i trening</h2>
+<label class="lbl">Ile kroków dziennie robisz średnio?</label><div class="opts">
+<label class="opt"><input type="radio" name="kroki" value="poniżej 5 tys." required><span>poniżej 5 tys.</span></label>
+<label class="opt"><input type="radio" name="kroki" value="5–8 tys."><span>5–8 tys.</span></label>
+<label class="opt"><input type="radio" name="kroki" value="8–10 tys."><span>8–10 tys.</span></label>
+<label class="opt"><input type="radio" name="kroki" value="10–12 tys."><span>10–12 tys.</span></label>
+<label class="opt"><input type="radio" name="kroki" value="powyżej 12 tys."><span>powyżej 12 tys.</span></label></div>
+<label class="lbl">Ile sesji treningowych w tygodniu?</label><div class="opts">
+<label class="opt"><input type="radio" name="sesje" value="0" required><span>0</span></label>
+<label class="opt"><input type="radio" name="sesje" value="1"><span>1</span></label>
+<label class="opt"><input type="radio" name="sesje" value="2"><span>2</span></label>
+<label class="opt"><input type="radio" name="sesje" value="3"><span>3</span></label>
+<label class="opt"><input type="radio" name="sesje" value="4"><span>4</span></label>
+<label class="opt"><input type="radio" name="sesje" value="5+"><span>5+</span></label></div>
+<label class="lbl">Co trenujesz? (siłownia, bieganie, zajęcia, dom)</label><input type="text" name="co_trenuje">
+<label class="lbl">Jak się czujesz na treningach?</label><div class="opts">
+<label class="opt"><input type="radio" name="energia" value="Mam dużo energii"><span>Mam dużo energii</span></label>
+<label class="opt"><input type="radio" name="energia" value="Różnie, zależy od snu"><span>Różnie — zależy od snu</span></label>
+<label class="opt"><input type="radio" name="energia" value="Brakuje mi paliwa"><span>Brakuje mi paliwa</span></label></div>
+<label class="lbl">Twoja praca</label><div class="opts">
+<label class="opt"><input type="radio" name="praca" value="Siedząca"><span>Siedząca</span></label>
+<label class="opt"><input type="radio" name="praca" value="Na nogach"><span>Na nogach</span></label>
+<label class="opt"><input type="radio" name="praca" value="Mieszana"><span>Mieszana</span></label></div>
+</div></section>
+<section><div class="card"><h2>3. Jedzenie teraz</h2>
+<label class="lbl">Ile posiłków dziennie jesz zwykle?</label><div class="opts">
+<label class="opt"><input type="radio" name="posilki" value="2"><span>2</span></label>
+<label class="opt"><input type="radio" name="posilki" value="3" required><span>3</span></label>
+<label class="opt"><input type="radio" name="posilki" value="4"><span>4</span></label>
+<label class="opt"><input type="radio" name="posilki" value="5+"><span>5+</span></label></div>
+<div class="grid2"><div><label class="lbl">O której wstajesz?</label><input type="text" name="wstaje" placeholder="np. 6:30"></div>
+<div><label class="lbl">O której idziesz spać?</label><input type="text" name="spi" placeholder="np. 23:00"></div></div>
+<label class="lbl">Gotowanie</label><div class="opts">
+<label class="opt"><input type="radio" name="gotowanie" value="Gotuję, mam czas"><span>Gotuję, mam czas</span></label>
+<label class="opt"><input type="radio" name="gotowanie" value="Gotuję, ale szybko (do 30 min)"><span>Gotuję, ale szybko — do 30 min</span></label>
+<label class="opt"><input type="radio" name="gotowanie" value="Wolę meal prep 2x w tygodniu"><span>Wolę meal prep 2× w tygodniu</span></label>
+<label class="opt"><input type="radio" name="gotowanie" value="Prawie nie gotuję"><span>Prawie nie gotuję</span></label></div>
+<label class="lbl">Jedzenie na mieście / na wynos</label><div class="opts">
+<label class="opt"><input type="radio" name="miasto" value="Rzadko"><span>Rzadko</span></label>
+<label class="opt"><input type="radio" name="miasto" value="1–2x w tygodniu"><span>1–2× w tygodniu</span></label>
+<label class="opt"><input type="radio" name="miasto" value="Często"><span>Często</span></label></div>
+</div></section>
+<section><div class="card"><h2>4. Rodzaj diety</h2>
+<label class="lbl">Jak jesz?</label><div class="opts">
+<label class="opt"><input type="radio" name="dieta" value="Wszystko" required><span>Wszystko</span></label>
+<label class="opt"><input type="radio" name="dieta" value="Wegetariańska" id="dietaWege"><span>Wegetariańska</span></label>
+<label class="opt"><input type="radio" name="dieta" value="Wegańska"><span>Wegańska</span></label>
+<label class="opt"><input type="radio" name="dieta" value="Bez glutenu"><span>Bez glutenu</span></label>
+<label class="opt"><input type="radio" name="dieta" value="Inna"><span>Inna</span></label></div>
+<div id="wegeBox" class="hidden">
+<label class="lbl">Jesz jajka?</label><div class="opts">
+<label class="opt"><input type="radio" name="jajka" value="Tak"><span>Tak</span></label>
+<label class="opt"><input type="radio" name="jajka" value="Nie"><span>Nie</span></label></div>
+<label class="lbl">Jesz nabiał (mleko, sery, jogurty)?</label><div class="opts">
+<label class="opt"><input type="radio" name="nabial" value="Tak"><span>Tak</span></label>
+<label class="opt"><input type="radio" name="nabial" value="Nie"><span>Nie</span></label></div>
+<label class="lbl">Jesz ryby?</label><div class="opts">
+<label class="opt"><input type="radio" name="ryby" value="Tak"><span>Tak</span></label>
+<label class="opt"><input type="radio" name="ryby" value="Nie"><span>Nie</span></label></div>
+</div>
+</div></section>
+<section><div class="card"><h2>5. Preferencje</h2>
+<label class="lbl">Produkty, których NIE lubisz i nie chcesz w jadłospisie</label><textarea name="nielubiane" rows="3"></textarea>
+<label class="lbl">Produkty, które uwielbiasz i chcesz mieć często</label><textarea name="ulubione" rows="3"></textarea>
+<label class="lbl">Alergie lub nietolerancje</label><input type="text" name="alergie">
+<label class="lbl">Słodycze</label><div class="opts">
+<label class="opt"><input type="radio" name="slodycze" value="Mogą być czasem w planie"><span>Mogą być czasem w planie</span></label>
+<label class="opt"><input type="radio" name="slodycze" value="Wolę bez słodyczy"><span>Wolę bez słodyczy</span></label></div>
+</div></section>
+<section><div class="card"><h2>6. Weekend</h2>
+<label class="lbl">Jak chcesz mieć w weekend?</label><div class="opts">
+<label class="opt"><input type="radio" name="weekend" value="Więcej kalorii w sobotę, mniej w tygodniu"><span>Więcej kalorii w sobotę</span></label>
+<label class="opt"><input type="radio" name="weekend" value="Równo cały tydzień"><span>Równo cały tydzień</span></label></div>
+<label class="lbl">Alkohol</label><div class="opts">
+<label class="opt"><input type="radio" name="alkohol" value="Nie piję"><span>Nie piję</span></label>
+<label class="opt"><input type="radio" name="alkohol" value="Okazjonalnie"><span>Okazjonalnie</span></label>
+<label class="opt"><input type="radio" name="alkohol" value="Co weekend"><span>Co weekend</span></label></div>
+</div></section>
+<section><div class="card"><h2>7. Zdrowie i suplementy</h2>
+<label class="lbl">Bierzesz jakieś suplementy? Jakie?</label><input type="text" name="suplementy">
+<label class="lbl">Coś ważnego zdrowotnie (leki, problemy z żołądkiem, tarczyca itp.)</label><textarea name="zdrowie" rows="3"></textarea>
+</div></section>
+<div id="msg"></div>
+<button class="btn" type="submit">Wyślij formularz</button>
+<p style="font-size:14px">Odpowiadam osobiście. Na podstawie formularza liczę kalorie i makro oraz układam jadłospis.</p>
+</form>
+</main>
+<footer><div class="wrap">artur pilch. / MASTER PT — Online Coaching</div></footer>
+<script>
+var wegeBox=document.getElementById('wegeBox');
+document.querySelectorAll('input[name="dieta"]').forEach(function(r){r.addEventListener('change',function(){wegeBox.classList.toggle('hidden',!(document.getElementById('dietaWege').checked));});});
+document.getElementById('dietForm').addEventListener('submit',function(e){e.preventDefault();var f=e.target;var data={};new FormData(f).forEach(function(v,k){data[k]=v;});data._subject='Formularz startowy — dieta: '+(data.imie||'');data._template='table';fetch('https://formsubmit.co/ajax/piluniu@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)}).then(function(r){return r.json();}).then(function(){document.getElementById('msg').innerHTML='<div class="ok">Formularz wysłany! Dziękuję — odezwę się osobiście z kaloriami i jadłospisem.</div>';f.reset();wegeBox.classList.add('hidden');window.scrollTo({top:0,behavior:'smooth'});}).catch(function(){document.getElementById('msg').innerHTML='<div class="err">Coś poszło nie tak przy wysyłce. Napisz do mnie proszę bezpośrednio na Instagramie: @arturpilchpt</div>';});});
+</script>
+</body></html>
